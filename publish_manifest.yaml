@@ -1,5 +1,5 @@
-status: pending
-repository: pending git_push
+status: published
+repository: https://github.com/tcs-sdlc-ai-assist/dev-smoke-20260822-134650-fd9b
 branch: master
 artifacts:
   - PLAN.md
