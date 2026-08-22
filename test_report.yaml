@@ -1,0 +1,25 @@
+status: passed
+executed_in: sandbox
+runs:
+  - name: backend-unit-and-api
+    command: '$HOME/.venvs/docmind/bin/python -m pytest -q'
+    cwd: backend
+    result: passed
+    tests: 4
+  - name: frontend-typecheck
+    command: node node_modules/typescript/bin/tsc --noEmit
+    cwd: frontend
+    result: passed
+  - name: frontend-sse-unit
+    command: node --import tsx --test tests/sse.test.ts
+    cwd: frontend
+    result: passed
+    tests: 3
+  - name: frontend-production-build
+    command: NODE_ENV=production node node_modules/next/dist/bin/next build
+    cwd: frontend
+    result: passed
+coverage_notes:
+  - Backend covers ingestion/chunking, prompt injection containment, API behavior, SSE, and workspace tenant isolation.
+  - Frontend covers the SSE parser and production type/build compilation.
+  - No Playwright browser E2E run was added; service dependencies are represented by the tested in-memory adapter in this sandbox.
