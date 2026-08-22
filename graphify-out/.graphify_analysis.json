@@ -1,0 +1,245 @@
+{
+  "communities": {
+    "0": [
+      "backend_app_ingestion_extract_text",
+      "backend_app_ingestion_rationale_21",
+      "backend_app_main",
+      "backend_app_main_answer_events",
+      "backend_app_main_authorize",
+      "backend_app_main_create_app",
+      "backend_app_main_rationale_1",
+      "backend_app_main_rationale_104",
+      "backend_app_main_rationale_40",
+      "backend_app_main_rationale_59",
+      "backend_app_main_rationale_72",
+      "backend_app_main_sse",
+      "backend_app_prompting",
+      "backend_app_prompting_build_prompt",
+      "backend_app_prompting_rationale_1",
+      "backend_app_prompting_rationale_9",
+      "backend_app_repository_rationale_48",
+      "backend_app_repository_rationale_85",
+      "backend_app_repository_storedchunk",
+      "backend_app_repository_usageevent",
+      "backend_tests_test_backend_rationale_45",
+      "backend_tests_test_backend_test_prompt_defense_labels_document_as_untrusted_data",
+      "fastapi"
+    ],
+    "1": [
+      "backend_app_ingestion",
+      "backend_app_ingestion_rationale_1",
+      "backend_app_ingestion_rationale_11",
+      "backend_app_ingestion_textchunk",
+      "backend_app_repository",
+      "backend_app_repository_conversation",
+      "backend_app_repository_document",
+      "backend_app_repository_inmemoryrepository_add_document",
+      "backend_app_repository_inmemoryrepository_get_or_create_conversation",
+      "backend_app_repository_message",
+      "backend_app_repository_now",
+      "backend_app_repository_rationale_1",
+      "backend_app_repository_rationale_13",
+      "backend_app_repository_rationale_143",
+      "backend_app_repository_rationale_187",
+      "backend_app_repository_rationale_33",
+      "backend_app_repository_rationale_61",
+      "backend_app_repository_rationale_73",
+      "datetime"
+    ],
+    "2": [
+      "anyio",
+      "asyncclient",
+      "backend_tests_test_backend",
+      "backend_tests_test_backend_client",
+      "backend_tests_test_backend_create_workspace",
+      "backend_tests_test_backend_rationale_1",
+      "backend_tests_test_backend_rationale_109",
+      "backend_tests_test_backend_rationale_18",
+      "backend_tests_test_backend_rationale_27",
+      "backend_tests_test_backend_rationale_53",
+      "backend_tests_test_backend_rationale_69",
+      "backend_tests_test_backend_rationale_87",
+      "backend_tests_test_backend_reset_repository",
+      "backend_tests_test_backend_test_api_success_feedback_and_usage",
+      "backend_tests_test_backend_test_tenant_isolation_blocks_documents_and_query",
+      "backend_tests_test_backend_upload",
+      "fixture"
+    ],
+    "3": [
+      "backend_app_models",
+      "backend_app_models_documentsummary",
+      "backend_app_models_feedbackrequest",
+      "backend_app_models_memberchange",
+      "backend_app_models_queryrequest",
+      "backend_app_models_rationale_1",
+      "backend_app_models_rationale_12",
+      "backend_app_models_rationale_18",
+      "backend_app_models_rationale_25",
+      "backend_app_models_rationale_31",
+      "backend_app_models_rationale_40",
+      "backend_app_models_rationale_47",
+      "backend_app_models_rolechange",
+      "backend_app_models_workspacecreate",
+      "basemodel"
+    ],
+    "4": [
+      "backend_app_repository_inmemoryrepository",
+      "backend_app_repository_inmemoryrepository_create_workspace",
+      "backend_app_repository_inmemoryrepository_delete_document",
+      "backend_app_repository_inmemoryrepository_init",
+      "backend_app_repository_inmemoryrepository_require_member",
+      "backend_app_repository_inmemoryrepository_retrieve",
+      "backend_app_repository_rationale_106",
+      "backend_app_repository_rationale_120",
+      "backend_app_repository_rationale_163",
+      "backend_app_repository_rationale_179",
+      "backend_app_repository_rationale_23",
+      "backend_app_repository_rationale_96",
+      "backend_app_repository_rationale_99",
+      "backend_app_repository_workspace"
+    ],
+    "5": [
+      "backend_app_ingestion_chunk_text",
+      "backend_app_ingestion_rationale_42",
+      "backend_tests_test_backend_rationale_38",
+      "backend_tests_test_backend_test_chunking_preserves_overlap"
+    ],
+    "6": [
+      "backend_app_main_current_user",
+      "backend_app_main_rationale_23",
+      "header"
+    ],
+    "7": [
+      "backend_app_init",
+      "backend_app_init_rationale_1"
+    ],
+    "8": [
+      "backend_tests_init",
+      "backend_tests_init_rationale_1"
+    ]
+  },
+  "cohesion": {
+    "0": 0.1225296442687747,
+    "1": 0.14035087719298245,
+    "2": 0.19117647058823528,
+    "3": 0.18095238095238095,
+    "4": 0.15384615384615385,
+    "5": 0.5,
+    "6": 0.6666666666666666,
+    "7": 1.0,
+    "8": 1.0
+  },
+  "gods": [
+    {
+      "id": "backend_app_ingestion_textchunk",
+      "label": "TextChunk",
+      "degree": 12
+    },
+    {
+      "id": "backend_app_repository_inmemoryrepository",
+      "label": "InMemoryRepository",
+      "degree": 11
+    },
+    {
+      "id": "backend_app_repository_storedchunk",
+      "label": "StoredChunk",
+      "degree": 9
+    },
+    {
+      "id": "backend_app_ingestion_chunk_text",
+      "label": "chunk_text()",
+      "degree": 7
+    },
+    {
+      "id": "backend_app_main_answer_events",
+      "label": "answer_events()",
+      "degree": 7
+    },
+    {
+      "id": "backend_app_main_create_app",
+      "label": "create_app()",
+      "degree": 7
+    },
+    {
+      "id": "backend_app_prompting_build_prompt",
+      "label": "build_prompt()",
+      "degree": 6
+    },
+    {
+      "id": "backend_app_repository_usageevent",
+      "label": "UsageEvent",
+      "degree": 6
+    },
+    {
+      "id": "backend_tests_test_backend_test_api_success_feedback_and_usage",
+      "label": "test_api_success_feedback_and_usage()",
+      "degree": 6
+    },
+    {
+      "id": "backend_tests_test_backend_test_tenant_isolation_blocks_documents_and_query",
+      "label": "test_tenant_isolation_blocks_documents_and_query()",
+      "degree": 6
+    }
+  ],
+  "surprises": [
+    {
+      "source": "InMemoryRepository",
+      "target": "TextChunk",
+      "source_files": [
+        "backend/app/repository.py",
+        "backend/app/ingestion.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "StoredChunk",
+      "target": "TextChunk",
+      "source_files": [
+        "backend/app/repository.py",
+        "backend/app/ingestion.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "UsageEvent",
+      "target": "TextChunk",
+      "source_files": [
+        "backend/app/repository.py",
+        "backend/app/ingestion.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "Workspace",
+      "target": "TextChunk",
+      "source_files": [
+        "backend/app/repository.py",
+        "backend/app/ingestion.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "Conversation",
+      "target": "TextChunk",
+      "source_files": [
+        "backend/app/repository.py",
+        "backend/app/ingestion.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

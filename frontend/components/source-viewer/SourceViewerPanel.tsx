@@ -1,0 +1,6 @@
+"use client";
+import type { Citation } from "@/types/citation";
+import { Icon } from "@/components/common/Icon";
+
+/** Show the selected citation’s local context in a side panel. */
+export function SourceViewerPanel({ citation, onClose }: { citation: Citation | null; onClose: () => void }): React.ReactElement | null { if (!citation) return null; return <aside role="dialog" aria-modal="true" aria-labelledby="source-title" style={{position:"fixed",zIndex:20,right:0,top:0,bottom:0,width:"min(420px,100vw)",background:"var(--surface)",borderLeft:"1px solid var(--border)",padding:28,boxShadow:"-8px 0 25px #0002"}}><button type="button" onClick={onClose} aria-label="Close source panel" style={{float:"right",border:0,background:"none",color:"var(--muted)"}}>×</button><p style={{color:"var(--muted)",font:"500 12px Arial,sans-serif",letterSpacing:".08em",textTransform:"uppercase"}}><Icon name="source" size={15}/> Source {citation.page ? `· Page ${citation.page}` : ""}</p><h2 id="source-title" style={{fontSize:20,fontWeight:600}}>Cited passage</h2><blockquote style={{margin:"24px 0",paddingLeft:18,borderLeft:"2px solid var(--accent)",color:"var(--foreground)"}}>{citation.snippet}</blockquote><p style={{fontSize:12,color:"var(--muted)",overflowWrap:"anywhere"}}>Document {citation.documentId}<br/>Chunk {citation.chunkId}</p></aside>; }

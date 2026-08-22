@@ -1,10 +1,10 @@
 todos:
   - id: slice-1
     content: Implement and unit/API-test the FastAPI RAG backend.
-    status: pending
+    status: done
   - id: slice-2
     content: Implement and test the Next.js workspace UI and BFF.
-    status: pending
+    status: done
   - id: slice-3
     content: Verify, document, commit, and publish the complete application.
     status: pending

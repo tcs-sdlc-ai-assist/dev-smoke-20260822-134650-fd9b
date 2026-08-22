@@ -1,0 +1,7 @@
+"use client";
+
+/** Render a consistent thin-stroke icon from the compact DocMind icon set. */
+export function Icon({ name, size = 20 }: { name: "menu" | "close" | "sun" | "moon" | "documents" | "chat" | "members" | "usage" | "plus" | "send" | "file" | "source"; size?: number }): React.ReactElement {
+  const paths: Record<string, React.ReactNode> = { menu:<><path d="M4 7h16M4 12h16M4 17h16"/></>, close:<><path d="m6 6 12 12M18 6 6 18"/></>, sun:<><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></>, moon:<path d="M20 14.1A8 8 0 1 1 9.9 4 6.2 6.2 0 0 0 20 14.1Z"/>, documents:<><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v5h5M10 13h5M10 17h5"/></>, chat:<path d="M20 11.5a7.5 7.5 0 0 1-9.8 7.1L5 20l1.5-4.3A7.5 7.5 0 1 1 20 11.5Z"/>, members:<><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0M16 5a3 3 0 0 1 0 6M18 20a5 5 0 0 0-3-4.6"/></>, usage:<><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></>, plus:<path d="M12 5v14M5 12h14"/>, send:<><path d="m21 3-7.5 18-3.5-7-7-3.5z"/><path d="M10 14 21 3"/></>, file:<><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v5h5"/></>, source:<><path d="M4 19.5V4.5A2.5 2.5 0 0 1 6.5 2H20v16H6.5A2.5 2.5 0 0 0 4 20.5"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20"/></> };
+  return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name]}</svg>;
+}

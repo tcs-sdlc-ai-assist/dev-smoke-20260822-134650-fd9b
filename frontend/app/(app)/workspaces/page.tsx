@@ -1,0 +1,3 @@
+import Link from "next/link";
+/** Show the current user’s available workspaces. */
+export default function WorkspacesPage(): React.ReactElement { return <section style={{maxWidth:760,margin:"0 auto",padding:"72px 32px"}}><p style={{color:"var(--muted)",font:"500 12px Arial,sans-serif",letterSpacing:".08em",textTransform:"uppercase"}}>Your workspaces</p><h1 style={{fontSize:42,fontWeight:500,letterSpacing:"-.04em",margin:"8px 0 34px"}}>Choose a place to think.</h1><Link href="/workspaces/workspace-demo/documents" style={{display:"block",border:"1px solid var(--border)",padding:24,borderRadius:7}}><strong>Northstar Research</strong><span style={{display:"block",color:"var(--muted)",marginTop:6}}>12 documents · 4 members</span></Link></section>; }
